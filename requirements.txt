@@ -1,0 +1,14 @@
+transformers
+datasets
+torch
+pandas
+numpy
+fastapi
+uvicorn
+streamlit
+requests
+scikit-learn
+python-dotenv
+tqdm
+beautifulsoup4
+re

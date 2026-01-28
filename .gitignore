@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Models (can be large)
+data/processed/
+data/raw/
+model_output/*
+!model_output/.gitkeep
+results/*
+!results/.gitkeep
+results_tmp/
+
+# OS
+.DS_Store
+Thumbs.db
